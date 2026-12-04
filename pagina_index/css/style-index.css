@@ -1,0 +1,456 @@
+/* Tipografía global que antes venía de header.css */
+* {
+  font-family: Arial, sans-serif;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#superior {
+  background-color: black;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+}
+
+#banner-texto {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: auto;
+}
+
+#banner-texto p {
+  font-size: 10px;
+}
+
+#banner-texto h3 {
+  font-family: 'anton', impact, sans-serif;
+  font-style: italic;
+}
+
+#banner-texto h2 {
+
+  font-family: 'anton', Impact, sans-serif;
+  color: red;
+  font-style: italic;
+
+}
+
+#superior img {
+  height: auto;
+  width: 180px;
+}
+
+
+
+
+
+
+
+#banner-derecha {
+  text-align: center;
+  background: #0d0d0d;
+  padding: 20px;
+  display: none;
+}
+
+#marca {
+  display: block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(0.65rem, 1.5vw, 0.85rem);
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  color: #e0e0e0;
+}
+
+#titulo-contorno {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(1.5rem, 4vw, 2.5rem);
+  color: transparent;
+  -webkit-text-stroke: 1px white;
+  margin: 4px 0 0;
+}
+
+#titulo-whey {
+  font-family: 'Anton', sans-serif;
+  font-size: clamp(2.2rem, 6vw, 3.6rem);
+  color: white;
+  line-height: 0.95;
+  margin: 0;
+}
+
+#subtitulo {
+  font-family: 'Anton', sans-serif;
+  font-style: italic;
+  font-size: clamp(0.8rem, 2vw, 1.1rem);
+  color: #d62828;
+  margin: 6px 0 14px;
+}
+
+#btn-producto {
+  display: inline-block;
+  font-family: 'Montserrat', sans-serif;
+  font-size: clamp(0.7rem, 1.5vw, 0.85rem);
+  color: white;
+  text-decoration: none;
+  border: 1px solid white;
+  padding: 6px 18px;
+  border-radius: 20px;
+}
+
+#medio {
+  display: flex;
+  flex-direction: column;
+}
+
+#texto-promo {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px;
+}
+
+#texto-promo h2 {
+  font-family: "BakBak One", sans-serif;
+}
+
+#texto-promo a {
+  text-decoration: none;
+  color: #2B72B3;
+}
+
+#carrusel-contenedor {
+  display: flex;
+  flex-direction: row;
+}
+
+
+#carousel {
+  display: flex;
+  gap: 24px;
+  width: 100%;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 24px 24px;
+}
+
+.box {
+  flex-shrink: 0;
+  width: 70%;
+  height: 300px;
+  background: white;
+  border: 2px solid #013565;
+  border-radius: 24px;
+  scroll-snap-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding-top: 16px;
+
+}
+
+/* Todas las imágenes del mismo alto para que el texto empiece alineado */
+.box img {
+  height: 120px;
+  object-fit: contain;
+}
+
+.box h3 {
+  font-family: "Inter", sans-serif;
+  font-weight: 800;
+  text-wrap: balance;
+
+}
+
+/* Nombre y detalles centrados */
+.box h3,
+.box p {
+  text-align: center;
+}
+
+.opciones-compra {
+  display: flex;
+  flex-direction: row;
+  gap: 16px;
+  padding: 16px 12px;
+  /* Siempre pegada abajo: precio y botón alineados en todas las cajas */
+  margin-top: auto;
+  /* En pantallas muy chicas el botón baja en vez de salirse de la caja */
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.opciones-compra a {
+  text-decoration: none;
+  color: black;
+}
+
+.precio {
+  background-color: #FFE5E5;
+  color: #D62828;
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: 800;
+  font-size: 16px;
+  white-space: nowrap;
+}
+
+.boton-add {
+  background-color: #013565;
+  color: white;
+  border-radius: 8px;
+  padding: 10px 16px;
+  font-size: 14px;
+  font-weight: 700;
+  transition: 0.3s;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.boton-add:hover {
+  background-color: #D62828;
+  transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#inferior {
+  display: flex;
+  flex-direction: row;
+  background-color: black;
+  justify-content: space-between;
+}
+
+#texto-inferior {
+  text-align: center;
+  color: white;
+  padding: 24px 0 24px 24px;
+}
+
+#inferior img {
+  width: auto;
+  height: 180px;
+  align-items: center;
+}
+
+
+
+/* =========================================
+   RESPONSIVE PARA TABLET (768px en adelante)
+   ========================================= */
+@media (min-width: 768px) {
+
+  /* 1. BANNER SUPERIOR EN FILA */
+  #superior {
+    flex-direction: row;
+    justify-content: space-around;
+    padding: 30px 20px;
+  }
+
+  #banner-texto p {
+    display: block;
+    /* Muestra "MUSCULO | RECUPERACION | FUERZA" */
+    font-size: 0.75rem;
+    margin-top: 8px;
+    letter-spacing: 1px;
+  }
+
+  #banner-texto h3 {
+    font-size: 2.2rem;
+    margin: 0;
+  }
+
+  #banner-texto h2 {
+    font-size: 3.2rem;
+    margin: 0;
+    line-height: 0.9;
+  }
+
+  #superior img {
+    width: 160px;
+    /* Agranda el bote de proteína central */
+  }
+
+  #banner-derecha {
+    display: block;
+    /* Muestra el bloque de Gold Standard */
+    background: transparent;
+    padding: 0;
+  }
+
+  /* 2. PROMOCIONES (2 TARJETAS VISIBLES EN TABLET) */
+  .box {
+    width: calc(50% - 12px);
+    height: auto;
+    padding: 20px;
+  }
+
+  /* 3. MEMBRESÍAS EN TABLET */
+  #inferior {
+    margin: 20px;
+    border-radius: 20px;
+    padding: 30px 40px;
+    align-items: center;
+  }
+
+  #texto-inferior {
+    text-align: left;
+    padding: 0;
+  }
+
+  /* Elimina los saltos de línea forzados (<br>) para que el texto fluya */
+  #texto-inferior p br {
+    display: none;
+  }
+
+  #texto-inferior p {
+    max-width: 450px;
+    margin-top: 10px;
+    line-height: 1.5;
+  }
+
+  #inferior img {
+    height: 200px;
+  }
+}
+
+/* RESPONSIVE PARA PC */
+@media (min-width: 1024px) {
+  #superior {
+    width: 100%;
+    justify-content: center;
+    gap: 60px;
+    padding: 45px 40px;
+  }
+
+  #banner-texto h3 {
+    font-size: 2.8rem;
+  }
+
+  #banner-texto h2 {
+    font-size: 4.2rem;
+  }
+
+  #superior img {
+    width: 210px;
+  }
+
+  main {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+  #medio {
+    width: 65%;
+    padding: 20px 10px 20px 30px;
+    justify-content: space-between;
+  }
+
+  #carousel {
+    overflow-x: visible;
+    padding: 0;
+    align-items: stretch;
+    flex: 1;
+  }
+
+  .box {
+    width: calc(33.33% - 16px);
+    height: auto;
+    justify-content: space-between;
+  }
+
+  #inferior {
+    width: calc(35% - 40px);
+    margin: 68px 30px 20px 10px;
+    padding: 35px 25px;
+    align-items: center;
+  }
+
+  #inferior img {
+    height: 170px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #superior {
+    width: 100%;
+    justify-content: center;
+    gap: 60px;
+    padding: 45px 40px;
+  }
+
+  #banner-texto h3 {
+    font-size: 2.8rem;
+  }
+
+  #banner-texto h2 {
+    font-size: 4.2rem;
+  }
+
+  #superior img {
+    width: 210px;
+  }
+
+  main {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: stretch;
+  }
+
+  #medio {
+    width: 100%;
+    padding: 20px 30px;
+  }
+
+  #carousel {
+    overflow-x: auto;
+    padding: 0 0 12px;
+    align-items: stretch;
+    flex: 1;
+  }
+
+  .box {
+    flex: 1 0 240px;
+    width: auto;
+    min-width: 240px;
+    height: auto;
+    justify-content: space-between;
+  }
+
+  #inferior {
+    width: calc(100% - 60px);
+    margin: 20px 30px;
+    padding: 35px 40px;
+    align-items: center;
+  }
+
+  #inferior img {
+    height: 200px;
+  }
+}

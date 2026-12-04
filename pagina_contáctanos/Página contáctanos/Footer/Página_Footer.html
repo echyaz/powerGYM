@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Footer - Ejemplo</title>
+
+    <!-- Archivo CSS -->
+    <link rel="stylesheet" href="Estilos_footer.css"/>
+
+    <!-- Link Íconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"/>
+
+    <!-- Link para fuentes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@200;300;400;500;600;700&family=Bakbak+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    
+</head>
+<body>
+    <header>Header</header>
+    <main>Main</main>
+
+    <!-- Footer -->
+    <footer class="seccion_inferior">
+        
+        <!-- Caja superior (Redes sociales y logotipo)-->
+        <section class="caja_superior">
+            <img class="logo_inferior" src="Imágenes/logo.png"/> 
+            <p class="texto_redes">Forma parte de nuestra comunidad</p>
+            <div class="redes_sociales">
+                <a class="link_redes" href="#">
+                    <i class="fa-brands fa-facebook"></i>
+                </a> 
+                <a class="link_redes" href="#">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a> 
+                <a class="link_redes" href="#">
+                    <i class="fa-brands fa-tiktok"></i>
+                </a> 
+                <a class="link_redes" href="#">
+                    <i class="fa-brands fa-instagram"></i>
+                </a> 
+            </div>
+        </section>
+
+        <!-- Caja inferior (Tienda, Legal y contactos) -->
+        <!-- Para pantallas menores a 768px -->
+        <section class="caja_inferior1">
+            <hr>
+            <details name="seccion" class="seccion s1">
+                <summary class="titulo_seccion">TIENDA</summary>
+                <div class="fondo">
+                    <ul>
+                        <li class="texto_lista"><a href="#">Productos</a></li>
+                        <li class="texto_lista"><a href="#">Promociones</a></li>
+                        <li class="texto_lista"><a href="#">Envíos</a></li>
+                        <li class="texto_lista"><a href="#">Cambios y devoluciones</a></li>
+                    </ul>
+                </div>
+            </details>
+            <hr>
+            <details name="seccion" class="seccion s2">
+                <summary class="titulo_seccion">LEGAL</summary>
+                <div class="fondo">
+                    <ul>
+                        <li class="texto_lista"><a href="#">Términos y condiciones</a></li>
+                        <li class="texto_lista"><a href="#">Política de privacidad</a></li>
+                        <li class="texto_lista"><a href="#">Libro de reclamaciones</a></li>
+                        <li class="texto_lista"><a href="#">Nosotros</a></li>
+                    </ul>
+                </div>
+            </details>
+            <hr>
+            <details name="seccion" class="seccion s3">
+                <summary class="titulo_seccion">CONTÁCTOS</summary>
+                <div class="fondo">
+                    <ul>
+                        <li class="texto_lista">Powergym@hotmail.com</li>
+                        <li class="texto_lista">+51 994 376 254</li>
+                        <li class="texto_lista">Av. Revolución, cerca a Av. José Carlos Mariátegui (Villa El Salvador, Lima).</li>
+                    </ul>
+                </div>
+            </details>
+            <hr>
+        </section>
+
+        <!-- Caja inferior (Tienda, Legal y contactos) -->
+         <!-- Para pantallas mayores a 768px -->
+        <section class="caja_inferior2">
+            <div class="caja_seccion c1">
+                <ul>
+                    <p class="lista_titulo">Tienda</p>
+                    <li class="texto_lista"><a href="#">Productos</a></li>
+                    <li class="texto_lista"><a href="#">Promociones</a></li>
+                    <li class="texto_lista"><a href="#">Envíos</a></li>
+                    <li class="texto_lista"><a href="#">Cambios y devoluciones</a></li>
+                </ul>
+            </div>
+
+            <div class="caja_seccion c2">
+                <ul>
+                    <p class="lista_titulo">Legal</p>
+                    <li class="texto_lista"><a href="#">Términos y condiciones</a></li>
+                    <li class="texto_lista"><a href="#">Política de privacidad</a></li>
+                    <li class="texto_lista"><a href="#">Libro de reclamaciones</a></li>
+                    <li class="texto_lista"><a href="#">Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="caja_seccion c3">
+                <ul>
+                    <p class="lista_titulo">Contáctos</p>
+                    <li class="texto_lista">powergym@hotmail.com</li>
+                    <li class="texto_lista">+51 994 376 254</li>
+                    <li class="texto_lista">Av. Revolución, cerca a Av. José Carlos Mariátegui (Villa El Salvador, Lima).</li>
+                </ul>
+            </div>
+        </section>
+        <p class="copyright">© 2026 PowerGym — Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>

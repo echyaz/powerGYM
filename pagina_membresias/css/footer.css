@@ -1,0 +1,167 @@
+/* =========================================================
+   FOOTER - PowerGym
+   Base: Contáctanos / Productos. Valores en px.
+   ========================================================= */
+
+.seccion_inferior {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    background-color: #001D3D;
+}
+
+/* Evita que reglas globales de cada página (ul / p en negrita, line-height) cambien el footer */
+.seccion_inferior {
+    font-family: "Inter", sans-serif;
+    line-height: 1.5;
+}
+
+.seccion_inferior ul {
+    list-style: none;
+    font-weight: 400;
+    line-height: 1.5;
+}
+
+.seccion_inferior p {
+    line-height: 1.5;
+}
+
+/* Caja superior: logo, texto y redes */
+.caja_superior {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 0;
+    width: 100%;
+}
+
+.caja_superior .texto_redes {
+    font-family: "Bakbak One", sans-serif;
+    font-size: 18px;
+    color: white;
+}
+
+.caja_superior .logo_inferior { width: 200px; }
+
+.redes_sociales {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.redes_sociales .link_redes {
+    color: white;
+    font-size: 25px;
+}
+
+/* Caja inferior móvil (acordeón) */
+.caja_inferior1 {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+}
+
+.caja_inferior1 hr {
+    width: 100%;
+    color: white;
+    opacity: 0.5;
+}
+
+.caja_inferior1 .titulo_seccion {
+    font-family: "Bakbak One", sans-serif;
+    color: white;
+    font-size: 15px;
+}
+
+.caja_inferior1 .texto_lista {
+    font-family: "Inter", sans-serif;
+    font-size: 13.5px;
+    color: white;
+}
+
+.caja_inferior1 .texto_lista a {
+    color: white;
+    text-decoration: none;
+}
+
+.caja_inferior2 { display: none; }
+
+.seccion{
+    font-family: "Inter", sans-serif;
+}
+
+/* Flecha del acordeón */
+.titulo_seccion {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.titulo_seccion::after {
+    font-size: 20px;
+    font-weight: 900;
+    content: "^";
+    color: white;
+    transition: transform 0.2s ease;
+}
+
+.seccion[open] .titulo_seccion::after { transform: rotate(180deg); }
+
+/* Copyright */
+.copyright {
+    font-family: "Inter", sans-serif;
+    font-size: 15px;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
+
+@media (min-width: 768px) {
+    .seccion_inferior { padding: 0; }
+
+    .caja_superior {
+        flex-direction: row;
+        padding: 20px 0;
+        gap: 30px;
+    }
+
+    .caja_inferior1 { display: none; }
+
+    .caja_inferior2 {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        padding: 20px 0;
+        width: 80%;
+    }
+
+    .caja_inferior2 .lista_titulo {
+        font-family: "Bakbak One", sans-serif;
+        color: white;
+        font-size: 20px;
+    }
+
+    .caja_inferior2 .texto_lista {
+        font-family: "Inter", sans-serif;
+        margin: 10px 0;
+        font-size: 15px;
+        list-style-type: none;
+        color: rgba(231, 230, 230, 0.792);
+    }
+
+    .caja_inferior2 .texto_lista a {
+        font-family: "Inter", sans-serif;
+        text-decoration: none;
+        color: rgba(231, 230, 230, 0.792);
+    }
+
+    .caja_seccion { width: 37%; }
+}
+
+@media (min-width: 1020px) {
+    .caja_seccion { width: 27%; }
+}

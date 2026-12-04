@@ -1,0 +1,159 @@
+/* Reglas globales que antes venían de header.css / footer.css */
+html { font-size: 62.5%; }
+* { font-family: Arial, sans-serif; }
+body {
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main { flex: 1; }
+
+/* CARRITO - móvil primero */
+#carrito-pagina {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 20px 16px 40px;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.titulo-seccion {
+    font-family: "Arial Black", Arial, sans-serif;
+    font-weight: 900;
+    font-size: 22px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+#carrito-lista {
+    background: #ececec;
+    border-radius: 8px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.producto {
+    position: relative;
+    background: #fff;
+    border: 1px solid #013565;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.25);
+    padding: 14px 40px 14px 14px;
+    display: grid;
+    grid-template-columns: 70px 1fr;
+    gap: 10px 14px;
+    align-items: center;
+}
+.producto-imagen {
+    width: 70px; height: 70px;
+    background: #f3f3f3;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 36px;
+}
+.producto-imagen img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.producto-nombre { font-size: 14px; font-weight: 700; }
+.producto-detalles { list-style: none; font-size: 12px; margin-top: 4px; }
+.producto-precio { font-size: 14px; font-weight: 700; grid-column: 1 / 2; }
+.producto-precio span { display: block; }
+
+.producto-cantidad { grid-column: 2 / 3; text-align: center; }
+.cantidad-control { display: flex; justify-content: center; align-items: center; gap: 14px; font-weight: 700; }
+.cantidad-control button {
+    width: 26px; height: 26px;
+    background: #fff;
+    border: 2px solid #111;
+    border-radius: 4px;
+    font-size: 18px; font-weight: 700; line-height: 1;
+    cursor: pointer;
+}
+.cantidad-control button:hover:not(:disabled) { background: #013565; color: #fff; border-color: #013565; }
+.cantidad-control button:disabled { opacity: .35; cursor: not-allowed; }
+.cantidad-maximo { font-size: 10px; margin-top: 4px; }
+
+.producto-eliminar {
+    position: absolute; top: 10px; right: 12px;
+    background: none; border: 0;
+    font-size: 24px; cursor: pointer; line-height: 1;
+}
+.producto-eliminar:hover { color: #d80000; }
+
+.carrito-vacio { text-align: center; padding: 30px 10px; font-size: 16px; }
+.carrito-vacio a { color: #013565; font-weight: 700; }
+
+#carrito-resumen { text-align: center; }
+#resumen-caja {
+    background: #fff;
+    border: 1px solid #013565;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.25);
+    padding: 16px;
+    display: flex; flex-direction: column; gap: 14px;
+    font-size: 13px; font-weight: 700; text-align: left;
+}
+.resumen-fila { display: flex; justify-content: space-between; gap: 10px; }
+#resumen-caja hr { border: 0; border-top: 1px solid #013565; }
+#boton-pagar {
+    margin-top: 16px;
+    background: #d80000; color: #fff;
+    border: 0; border-radius: 20px;
+    font-weight: 700; font-size: 15px;
+    padding: 10px 26px;
+    box-shadow: 0 3px 6px rgba(0,0,0,.3);
+    cursor: pointer;
+}
+#boton-pagar:hover:not(:disabled) { background: #b00000; }
+#boton-pagar:disabled { opacity: .5; cursor: not-allowed; }
+
+#envio-opciones { display: flex; flex-direction: column; gap: 14px; }
+.envio-tarjeta {
+    display: flex; flex-direction: column; gap: 8px;
+    background: #fff;
+    border: 1px solid #013565;
+    border-radius: 12px;
+    box-shadow: 0 2px 5px rgba(0,0,0,.25);
+    padding: 12px 14px;
+    font-size: 11px;
+    cursor: pointer;
+}
+.envio-tarjeta:has(input:checked) { border-width: 2px; }
+.envio-cabecera { display: flex; justify-content: space-between; font-weight: 700; font-size: 12px; }
+.envio-gratis { color: #1b9e2a; }
+.envio-cuerpo { display: flex; gap: 8px; align-items: flex-start; }
+.envio-cuerpo input { accent-color: #d80000; margin-top: 2px; }
+.envio-horario { margin-top: auto; }
+
+@media (min-width: 768px) {
+    #carrito-pagina {
+        display: grid;
+        grid-template-columns: 1fr 260px;
+        grid-template-areas:
+            "productos resumen"
+            "envio     envio";
+        gap: 24px 30px;
+        padding: 30px 24px 50px;
+        align-items: start;
+    }
+    #carrito-productos { grid-area: productos; }
+    #carrito-resumen   { grid-area: resumen; margin-top: 56px; }
+    #carrito-envio     { grid-area: envio; }
+
+    .titulo-seccion { font-size: 26px; }
+    #carrito-lista { padding: 20px; gap: 18px; }
+
+    .producto {
+        grid-template-columns: 90px 1fr 120px 130px;
+        padding: 14px 50px 14px 14px;
+    }
+    .producto-imagen { width: 90px; height: 90px; }
+    .producto-precio, .producto-cantidad { grid-column: auto; }
+
+    #envio-opciones { flex-direction: row; max-width: 620px; }
+    .envio-tarjeta { flex: 1; }
+}
+#carrito-envio[hidden]{display:none;}

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrito de compras - PowerGym</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bakbak+One&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/sidebar.css">
+    <link rel="stylesheet" href="css/carrito.css">
+    <link rel="stylesheet" href="css/footer.css">
+    
+</head>
+<body>
+    <header class="seccion_superior">
+        <div id="header-arriba">
+            <div id="padre-derecha">
+                <div id="caja1">
+                    <button class="btn" type="button"
+                        data-bs-toggle="offcanvas" data-bs-target="#menu_lateral"
+                        data-bs-theme="dark" aria-controls="menu_lateral" aria-label="Abrir menú">
+                        <i class="fa-solid fa-bars"></i>
+                    </button>
+
+                    <aside class="offcanvas offcanvas-start" tabindex="-1" id="menu_lateral"
+                        aria-labelledby="titulo_sidebar">
+                        <div class="offcanvas-header">
+                            <p class="offcanvas-title" id="titulo_sidebar">APARTADOS</p>
+                            <button type="button" class="btn-close" data-bs-dismiss="offcanvas"
+                                data-bs-theme="dark" aria-label="Cerrar"></button>
+                        </div>
+                        <div class="offcanvas-body cuerpo_menu_lateral">
+                            <div class="caja_links">
+                                <div class="casilla_link">
+                                    <a class="link" href="../pagina_index/index.html"><i class="fa-solid fa-house"></i><p class="texto_link">Inicio</p></a>
+                                </div>
+                                <div class="casilla_link">
+                                    <a class="link" href="../p%C3%A1gina_productos/P%C3%A1gina%20productos/P%C3%A1gina_productos.html"><i class="fa-solid fa-bolt"></i><p class="texto_link">Productos</p></a>
+                                </div>
+                                <div class="casilla_link">
+                                    <a class="link" href="../pagina_membresias/membresias.html"><i class="fa-solid fa-dumbbell"></i><p class="texto_link">Membresías</p></a>
+                                </div>
+                                <div class="casilla_link">
+                                    <a class="link" href="../pagina_nosotros/nosotros.html"><i class="fa-solid fa-users"></i><p class="texto_link">Nosotros</p></a>
+                                </div>
+                                <div class="casilla_link">
+                                    <a class="link" href="../pagina_cont%C3%A1ctanos/P%C3%A1gina%20cont%C3%A1ctanos/P%C3%A1gina_Cont%C3%A1ctanos.html"><i class="fa-solid fa-phone-flip"></i><p class="texto_link">Contáctanos</p></a>
+                                </div>
+                            </div>
+                            <img class="logo_sidebar" src="img/logo.png" alt="Logo PowerGym">
+                        </div>
+                    </aside>
+                </div>
+                <div id="caja2">
+                    <a href="../pagina_index/index.html" id="logo"><img src="img/logo.png" alt="PowerGym"></a>
+                </div>
+            </div>
+
+            <div id="padre-izquierda">
+                <div id="caja4">
+                    <form id="buscador" action="../p%C3%A1gina_productos/P%C3%A1gina%20productos/P%C3%A1gina_productos.html" method="get">
+                        <input id="buscador1" type="search" name="q" placeholder="Buscar..." aria-label="Buscar productos">
+                        <button id="buscador2" type="submit">Buscar</button>
+                    </form>
+                </div>
+                <div id="caja5">
+                    <div id="carrito">
+                        <a href="carrito.html" aria-label="Carrito de compras">
+                            <img src="img/carrito-logo.png" alt="">
+                            <span id="carrito-contador" hidden>0</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="header-abajo">
+            <div id="caja3">
+                <nav aria-label="Navegación principal">
+                    <a href="../pagina_index/index.html">Inicio</a>
+                    <a href="../p%C3%A1gina_productos/P%C3%A1gina%20productos/P%C3%A1gina_productos.html">Productos</a>
+                    <a href="../pagina_membresias/membresias.html">Membresías</a>
+                    <a href="../pagina_nosotros/nosotros.html">Nosotros</a>
+                    <a href="../pagina_cont%C3%A1ctanos/P%C3%A1gina%20cont%C3%A1ctanos/P%C3%A1gina_Cont%C3%A1ctanos.html">Contáctanos</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main id="carrito-pagina">
+
+        <section id="carrito-productos">
+            <h1 class="titulo-seccion">Tu carrito de compras</h1>
+            <div id="carrito-lista">
+                <!-- Los productos se generan con js/carrito.js -->
+            </div>
+        </section>
+
+        <aside id="carrito-resumen">
+            <h2 class="titulo-seccion">Resumen de la compra</h2>
+            <div id="resumen-caja">
+                <div class="resumen-fila"><span>Productos (<span id="resumen-cantidad">0</span>):</span><span id="resumen-subtotal">S/0.00</span></div>
+                <div class="resumen-fila"><span>Descuentos:</span><span id="resumen-descuento">S/0.00</span></div>
+                <div class="resumen-fila"><span>Envío:</span><span id="resumen-envio">S/0.00</span></div>
+                <hr>
+                <div class="resumen-fila resumen-total"><span>Total:</span><span id="resumen-total">S/0.00</span></div>
+            </div>
+            <button id="boton-pagar" type="button">Proceder al pago</button>
+        </aside>
+
+        <section id="carrito-envio">
+            <h2 class="titulo-seccion">Detalles de envío</h2>
+            <div id="envio-opciones">
+                <label class="envio-tarjeta" id="envio-retiro">
+                    <div class="envio-cabecera">
+                        <span class="envio-titulo"><i class="fa-solid fa-store"></i> Punto de retiro</span>
+                        <span class="envio-precio envio-gratis">Gratis</span>
+                    </div>
+                    <div class="envio-cuerpo">
+                        <input type="radio" name="envio" value="0">
+                        <p>Retira desde mañana, 9:00 am<br>OZONA FITNESS GYM, en Av. Revolución, cerca a Av. José Carlos Mariátegui (Villa El Salvador, Lima).</p>
+                    </div>
+                    <p class="envio-horario">Lun a Dom 11:00 am a 9:00 pm</p>
+                </label>
+
+                <label class="envio-tarjeta" id="envio-domicilio">
+                    <div class="envio-cabecera">
+                        <span class="envio-titulo"><i class="fa-solid fa-truck-fast"></i> Envío</span>
+                        <span class="envio-precio">S/ 15.00</span>
+                    </div>
+                    <div class="envio-cuerpo">
+                        <input type="radio" name="envio" value="15" checked>
+                        <p>Recíbelo mañana</p>
+                    </div>
+                    <p class="envio-horario">Lun a Sáb 8:00 am a 6:00 pm</p>
+                </label>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="seccion_inferior">
+
+        <!-- Caja superior (Redes sociales y logotipo)-->
+        <section class="caja_superior">
+            <img class="logo_inferior" src="img/logo.png" alt="Logo PowerGym">
+            <p class="texto_redes">Forma parte de nuestra comunidad</p>
+            <div class="redes_sociales">
+                <a class="link_redes" href="https://www.facebook.com/?locale=es_LA"><i class="fa-brands fa-facebook"></i></a>
+                <a class="link_redes" href="https://chat.whatsapp.com/G73Eg6o45EvAhrOG4x3ENq"><i class="fa-brands fa-whatsapp"></i></a>
+                <a class="link_redes" href="https://www.tiktok.com/es/"><i class="fa-brands fa-tiktok"></i></a>
+                <a class="link_redes" href="https://www.instagram.com/?flo=true"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </section>
+
+        <!-- Caja inferior (Tienda, Legal y contactos) - pantallas menores a 768px -->
+        <section class="caja_inferior1">
+            <hr>
+            <details name="seccion" class="seccion s1">
+                <summary class="titulo_seccion">TIENDA</summary>
+                <div class="fondo">
+                    <ul>
+                        <li class="texto_lista"><a href="../p%C3%A1gina_productos/P%C3%A1gina%20productos/P%C3%A1gina_productos.html">Productos</a></li>
+                        <li class="texto_lista"><a href="#">Promociones</a></li>
+                        <li class="texto_lista"><a href="#">Envíos</a></li>
+                        <li class="texto_lista"><a href="#">Cambios y devoluciones</a></li>
+                    </ul>
+                </div>
+            </details>
+            <hr>
+            <details name="seccion" class="seccion s2">
+                <summary class="titulo_seccion">LEGAL</summary>
+                <div class="fondo">
+                    <ul>
+                        <li class="texto_lista"><a href="#">Términos y condiciones</a></li>
+                        <li class="texto_lista"><a href="#">Política de privacidad</a></li>
+                        <li class="texto_lista"><a href="#">Libro de reclamaciones</a></li>
+                        <li class="texto_lista"><a href="../pagina_nosotros/nosotros.html">Nosotros</a></li>
+                    </ul>
+                </div>
+            </details>
+            <hr>
+            <details name="seccion" class="seccion s3">
+                <summary class="titulo_seccion">CONTÁCTOS</summary>
+                <div class="fondo">
+                    <ul>
+                        <li class="texto_lista">powergym@hotmail.com</li>
+                        <li class="texto_lista">+51 994 376 254</li>
+                        <li class="texto_lista">Av. Revolución, cerca a Av. José Carlos Mariátegui (Villa El Salvador, Lima).</li>
+                    </ul>
+                </div>
+            </details>
+            <hr>
+        </section>
+
+        <!-- Caja inferior (Tienda, Legal y contactos) - pantallas mayores a 768px -->
+        <section class="caja_inferior2">
+            <div class="caja_seccion c1">
+                <ul>
+                    <p class="lista_titulo">Tienda</p>
+                    <li class="texto_lista"><a href="../p%C3%A1gina_productos/P%C3%A1gina%20productos/P%C3%A1gina_productos.html">Productos</a></li>
+                    <li class="texto_lista"><a href="#">Promociones</a></li>
+                    <li class="texto_lista"><a href="#">Envíos</a></li>
+                    <li class="texto_lista"><a href="#">Cambios y devoluciones</a></li>
+                </ul>
+            </div>
+
+            <div class="caja_seccion c2">
+                <ul>
+                    <p class="lista_titulo">Legal</p>
+                    <li class="texto_lista"><a href="#">Términos y condiciones</a></li>
+                    <li class="texto_lista"><a href="#">Política de privacidad</a></li>
+                    <li class="texto_lista"><a href="#">Libro de reclamaciones</a></li>
+                    <li class="texto_lista"><a href="../pagina_nosotros/nosotros.html">Nosotros</a></li>
+                </ul>
+            </div>
+
+            <div class="caja_seccion c3">
+                <ul>
+                    <p class="lista_titulo">Contáctos</p>
+                    <li class="texto_lista">powergym@hotmail.com</li>
+                    <li class="texto_lista">+51 994 376 254</li>
+                    <li class="texto_lista">Av. Revolución, cerca a Av. José Carlos Mariátegui (Villa El Salvador, Lima).</li>
+                </ul>
+            </div>
+        </section>
+        <p class="copyright">© 2026 PowerGym — Todos los derechos reservados</p>
+    </footer>
+    <script src="js/almacen.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/carrito.js"></script>
+</body>
+</html>

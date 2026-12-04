@@ -1,0 +1,152 @@
+/* Tipografía global que antes venía de header.css */
+* { font-family: Arial, sans-serif; }
+
+
+
+
+
+#padre-arriba{
+  display: flex;
+  flex-direction: column;
+  
+}
+#texto-nosotros {
+  background-color: #001D3D;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 30px 20px;
+  font-family: "Bakbak One", sans-serif;
+}
+
+#texto-nosotros h3 {
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+  font-weight: 400;
+}
+#texto-nosotros h3,
+#texto-nosotros p {
+  font-family: "Bakbak One", sans-serif;
+}
+
+#texto-nosotros p {
+  max-width: 340px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+
+#imagen-nosotros img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  display: block;
+}
+#padre-abajo {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  padding: 50px 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+#calidad,
+#ubicacion {
+  background-color: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  display: flex;
+  flex-direction: column;
+}
+
+
+#calidad img,
+#ubicacion img {
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  display: block;
+}
+
+#calidad h3,
+#ubicacion h3 {
+  font-size: 1.3rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #001D3D;
+  margin: 26px 28px 0;
+  line-height: 1.25;
+  font-family: "Bakbak One", sans-serif;
+}
+
+#calidad p,
+#ubicacion p {
+  font-family: "Inter", sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #444;
+  margin: 16px 28px 32px;
+}
+/* TABLET */
+@media (min-width: 768px) {
+  #padre-arriba {
+    display: flex;
+    flex-direction: row;
+  }
+
+  #texto-nosotros,
+  #imagen-nosotros {
+    flex: 1;
+  }
+
+  #texto-nosotros {
+    padding: 30px;
+  }
+
+  #imagen-nosotros {
+    position: relative;
+    min-height: 320px;
+  }
+
+  #imagen-nosotros img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+  #padre-abajo {
+    flex-direction: row;
+    gap: 30px;
+    padding: 60px 30px;
+  }
+  #calidad,
+  #ubicacion {
+    flex: 1;
+  }
+}
+
+/* PC */
+@media (min-width: 1024px) {
+  #texto-nosotros {
+    padding: 60px;
+  }
+  #padre-abajo {
+    gap: 40px;
+    padding: 70px 30px;
+  }
+}
+.oculto {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.oculto.visible {
+  opacity: 1;
+  transform: translateY(0);
+}

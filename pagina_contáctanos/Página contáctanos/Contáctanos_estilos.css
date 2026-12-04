@@ -1,0 +1,220 @@
+html{
+    font-size: 62.5%; /* Transforma el font-size predeterminado de 16px a 10px */
+}
+
+*{
+    margin:0; /* Elimina el margin de todos los elementos */
+    padding:0; /* Elimina el padding de todos los elementos */
+    font-family: Arial, sans-serif;
+}
+
+/*
+===================================================
+== Estructura de la página (Todas las pantallas) ==
+===================================================
+*/
+
+body{
+
+    /* margin: 0px; */ 
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    
+    /* Header */
+    .seccion_superior{
+        
+        background-color: #013565; 
+    }
+}
+
+/*
+=========================================
+== Distribución de elementos (Móviles) ==
+=========================================
+*/
+
+.seccion_intermedia{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(43, 116, 226);;
+    align-items: center;
+    min-height: 100svh;
+}
+
+/* Caja formulario */
+.caja_formulario{
+    display:flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px 10px;
+    min-height: 550px; 
+    width: 80%;
+
+    /* Título formulario */
+    .titulo{
+        font-size: 3rem;
+        font-family: "Bakbak One", sans-serif;
+    }
+}
+
+/*
+==================================================
+== Distribución de elementos formulario (Móvil) ==
+==================================================
+*/
+
+.formulario{
+    display: flex;
+    flex-direction: column;
+    font-family: "Bai Jamjuree", sans-serif;
+    height: 80%; /* height: 80% */ 
+    width: 90%;
+
+    /* Texto casilla */
+    .texto_casilla{
+        font-size: 1.5rem;
+        font-weight: 600;
+    }
+
+    /* Texto placeholder */
+    .casilla{
+        padding: 10px 7px;
+        min-height: 34.24px;
+        height: auto;
+        font-size: 1.4rem;
+        font-family: "Bai Jamjuree", sans-serif;
+        font-weight: 500;
+    }
+
+    /* Texto */
+    .c1{
+        resize:none; /* Para desactivar la opción para cambiar el diseño */
+        height: 50%; 
+        padding: 7px 
+    }
+}
+
+/* Diseño botón */
+.botonAlerta{
+    font-family: "Bakbak One", sans-serif;
+    background-color: red;
+    font-size: 1.5rem;
+    padding: 0.3em;
+    cursor: pointer;
+    border: 0px none;
+    color: white;
+    width: 60%;
+    transition: background-color 0.2s ease;
+}
+
+.botonAlerta:hover{
+    background-color: rgb(169, 35, 35);
+}
+
+/*
+===========================
+== Diseño alerta (Móvil) ==
+===========================
+*/
+
+.Alerta {
+    font-size: 1.6rem;
+    position: fixed;      /* Se superpone, no afecta el diseño */
+    top: 10px; /* bottom: 20px */
+    right: 0px; /* right: 20px */
+    z-index: 9999;        /* Queda por encima de todo (Por dicha razón se le coloca el máximo valor posible*/
+    padding: 16px 24px;
+    background: #0b3d1f;
+    color: #4ade80;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+
+  
+    /* oculta por defecto, con animación suave */
+    opacity: 0;
+    transform: translateX(20px);
+    pointer-events: none;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.Alerta.mostrar {
+  opacity: 1;
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+
+
+@media (min-width: 456px){
+    
+    /* Cambio de tamaño caja formulario */
+    .caja_formulario{
+        width: 359.4px;
+    }
+
+    .Alerta{
+        top: 20px;
+        right: 20px;
+    }
+}
+
+/*
+========================================
+== Distribución de elementos (Tablet) ==
+========================================
+*/
+
+@media (min-width: 768px){
+
+    .caja_formulario{
+        justify-content: space-around;
+        gap: 2.5px;
+        width: 450px; 
+        min-height: 550px;
+        height: 75%;
+        max-height: 785px;
+        padding: 25px 10px;
+        
+    }
+
+    .formulario{
+
+        .casilla{
+            max-height: 40px;
+        }
+
+        .c1{
+            max-height: 290px;
+        }
+    }
+}
+
+/*
+===================================================
+== Distribución de elementos (Pantallas grandes) ==
+===================================================
+*/
+
+
+@media (min-width: 856px){
+
+    .seccion_intermedia{
+        align-items: flex-start;
+        background-image: url(Imágenes/Fondo\ -\ JPG.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    /* Cambio de tamaño caja formulario */
+    .caja_formulario{
+        justify-content: space-between;
+        width: 409.4px;
+        height: 600px;
+        margin: 0px 12.5%
+    }
+}

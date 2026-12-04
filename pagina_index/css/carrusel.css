@@ -1,0 +1,220 @@
+body {
+    line-height: normal;
+}
+
+h2,
+h3,
+h4,
+p,
+ul {
+    margin: 0;
+    padding: 0;
+    font-weight: bold;
+    line-height: normal;
+}
+
+p {
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
+h3 {
+    font-size: 1.17em;
+}
+
+h4 {
+    font-size: 1em;
+}
+
+hr {
+    margin: 0;
+    color: inherit;
+    border: 0;
+    border-top: 1px solid;
+    opacity: 1;
+}
+
+#carrusel-banner {
+    grid-column: 1 / -1;
+    width: 100%;
+}
+
+#carrusel-banner .slide-banner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    min-height: 420px;
+    padding: 40px 80px;
+    background-color: #000;
+}
+
+#carrusel-banner .slide-rojo {
+    --color-acento: #FF0000;
+}
+
+#carrusel-banner .slide-amarillo {
+    --color-acento: #FFC300;
+}
+
+#carrusel-banner .slide-azul {
+    --color-acento: #1FA2FF;
+}
+
+#carrusel-banner .banner-texto,
+#carrusel-banner .banner-derecha {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 340px;
+}
+
+#carrusel-banner .banner-texto h3 {
+    font-family: 'Anton', sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 1;
+    color: white;
+}
+
+#carrusel-banner .banner-texto h2 {
+    font-family: 'Anton', sans-serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: 82px;
+    line-height: 1.05;
+    color: var(--color-acento);
+}
+
+#carrusel-banner .banner-texto p {
+    margin-top: 8px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+    color: white;
+}
+
+#carrusel-banner .banner-img {
+    height: 320px;
+    width: auto;
+}
+
+#carrusel-banner .marca {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 3px;
+    color: white;
+}
+
+#carrusel-banner .titulo-contorno {
+    margin-top: 6px;
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    font-size: 42px;
+    line-height: 1.1;
+    color: transparent;
+    -webkit-text-stroke: 1.5px white;
+}
+
+#carrusel-banner .titulo-grande {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+    font-size: 64px;
+    line-height: 1.1;
+    color: white;
+    white-space: nowrap;
+}
+
+#carrusel-banner .subtitulo {
+    font-family: 'Anton', sans-serif;
+    font-style: italic;
+    font-size: 17px;
+    color: var(--color-acento);
+}
+
+#carrusel-banner .btn-producto {
+    margin-top: 22px;
+    padding: 9px 24px;
+    border: 1.5px solid white;
+    border-radius: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    color: white;
+    text-decoration: none;
+}
+
+#carrusel-banner .btn-producto:hover {
+    background-color: var(--color-acento);
+    border-color: var(--color-acento);
+    color: #000;
+}
+
+@media (max-width: 1400px) {
+    #carrusel-banner .slide-banner {
+        gap: 40px;
+        min-height: 320px;
+        padding: 30px 70px;
+    }
+
+    #carrusel-banner .banner-texto,
+    #carrusel-banner .banner-derecha {
+        width: 270px;
+    }
+
+    #carrusel-banner .banner-texto h3 {
+        font-size: 36px;
+    }
+
+    #carrusel-banner .banner-texto h2 {
+        font-size: 60px;
+    }
+
+    #carrusel-banner .banner-img {
+        height: 240px;
+    }
+
+    #carrusel-banner .titulo-contorno {
+        font-size: 32px;
+    }
+
+    #carrusel-banner .titulo-grande {
+        font-size: 48px;
+    }
+}
+
+@media (max-width: 767px) {
+    #carrusel-banner .slide-banner {
+        flex-direction: column;
+        gap: 14px;
+        padding: 24px 50px 40px;
+    }
+
+    #carrusel-banner .banner-texto h3 {
+        font-size: 30px;
+    }
+
+    #carrusel-banner .banner-texto h2 {
+        font-size: 46px;
+    }
+
+    #carrusel-banner .banner-img {
+        height: 200px;
+    }
+
+    #carrusel-banner .titulo-contorno {
+        font-size: 26px;
+    }
+
+    #carrusel-banner .titulo-grande {
+        font-size: 38px;
+    }
+}

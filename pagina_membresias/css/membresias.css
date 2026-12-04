@@ -1,0 +1,107 @@
+/* Reglas globales que antes venían de header.css / footer.css */
+html { font-size: 62.5%; }
+* { font-family: Arial, sans-serif; }
+body {
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main { flex: 1; }
+
+/* MEMBRESÍAS - móvil primero */
+#membresias { background: #fff; }
+
+#membresias-intro {
+    background: linear-gradient(rgba(1,20,40,.88), rgba(1,20,40,.95)), #0b1f33;
+    color: #fff;
+    padding: 30px 20px 110px;
+}
+#membresias-titulo { font-size: 40px; font-weight: 800; margin-bottom: 8px; }
+#membresias-subtitulo { font-size: 16px; color: #d5dde5; max-width: 620px; }
+
+#planes {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0 20px 40px;
+    margin-top: -80px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.plan {
+    position: relative;
+    background: #fff;
+    border-radius: 28px;
+    padding: 24px 20px;
+    box-shadow: 0 4px 14px rgba(0,0,0,.25);
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+.plan-nombre { font-size: 26px; font-weight: 700; }
+.plan-descripcion { font-size: 17px; color: #555; font-weight: 300; }
+
+.plan-precio { display: flex; flex-direction: column; gap: 2px; font-size: 14px; }
+.precio-desde { font-size: 13px; color: #444; }
+.precio-antes { color: #666; font-size: 13px; }
+.precio-oferta { font-size: 24px; font-weight: 700; }
+.precio-descuento { font-size: 11px; font-weight: 700; color: #1fbf3a; }
+.precio-periodo { font-weight: 700; }
+.precio-periodo span { font-weight: 300; }
+.precio-despues { color: #555; }
+.plan-fidelidad { font-size: 12px; color: #777; margin-top: 4px; }
+
+.plan-boton {
+    align-self: center;
+    background: #ffd21f;
+    color: #000;
+    font-weight: 700;
+    font-size: 14px;
+    border: 0;
+    border-radius: 20px;
+    padding: 6px 22px;
+    cursor: pointer;
+    transition: transform .15s ease, background .15s ease;
+}
+.plan-boton:hover:not(:disabled) { transform: scale(1.05); background: #ffe055; }
+.plan-boton:disabled { cursor: default; opacity: .85; }
+
+.plan-beneficios { list-style: none; display: flex; flex-direction: column; gap: 14px; margin-top: 6px; }
+.beneficio { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; font-weight: 700; }
+.beneficio i { margin-top: 2px; font-size: 15px; flex-shrink: 0; }
+.beneficio.si i { color: #1fbf6a; }
+.beneficio.no i { color: #222; }
+
+/* Plan VIP oscuro */
+.plan-vip { background: #1c1c1e; color: #fff; }
+.plan-vip .plan-descripcion,
+.plan-vip .precio-desde,
+.plan-vip .precio-antes,
+.plan-vip .precio-despues,
+.plan-vip .plan-fidelidad { color: #cfcfcf; }
+.plan-etiqueta {
+    position: absolute;
+    top: -14px;
+    right: 18px;
+    background: #ffd21f;
+    color: #000;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 8px;
+}
+
+/* Tablet y PC: 3 columnas */
+@media (min-width: 768px) {
+    #membresias-intro { padding: 40px 40px 130px; }
+    #membresias-titulo { font-size: 56px; }
+    #planes { flex-direction: row; align-items: stretch; gap: 20px; padding: 0 30px 60px; margin-top: -100px; }
+    .plan { flex: 1; }
+}
+@media (min-width: 1024px) {
+    #membresias-intro { padding-left: max(40px, calc((100% - 1200px) / 2 + 30px)); }
+    .plan { padding: 28px 24px; }
+}

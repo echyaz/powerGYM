@@ -1,0 +1,539 @@
+
+html{
+    font-size: 62.5%; /* Transforma el font-size predeterminado de 16px a 10px */
+}
+
+*{
+    margin: 0px; /* Elimina el margin de todos los elementos */
+    padding: 0px; /* Elimina el padding de todos los elementos */
+}
+
+/*
+=============================
+== Estructura de la página ==
+=============================
+*/
+
+body{
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto 1fr auto; 
+
+    /* --- Header --- */
+    .seccion_superior{
+        background-color: #013565; 
+    }
+
+    /* --- Main --- */
+    .seccion_intermedia{
+        background-color: white;
+    }
+
+}
+
+/* 
+(Movil)
+========================================
+== Distribución de elementos del Main ==
+========================================
+*/
+
+.seccion_intermedia{
+    padding: 10px 20px;
+    /* padding: 10px */
+}
+
+.caja_compras{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 0px; 
+    /* padding: 0px 10px */
+    /* height: 100% (Es irrelevante) */
+    
+    /* Filtro para móviles */
+    .filtros_1{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 0px;
+    }
+    
+    /* Contenedor de los productos */
+    .caja_productos{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0px;
+        gap: 15px;
+    }
+}
+
+/* Caja del filtro de móviles */
+.caja_icono_filtro{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    border: 1.5px solid white;
+    border-radius: 5px;
+    padding: 5px;
+    font-size: 1.3rem;
+    gap: 10px;
+    transition: border 0.4s ease;
+}
+
+.caja_icono_filtro:hover{
+    padding: 5px;
+    border: 1.5px solid black;
+    border-radius: 5px;
+}
+
+/*
+======================================
+== Diseño para el filtro de móviles ==
+======================================
+*/
+
+#sidebar_filtros{
+    width: 350px;
+
+    #sidebar_filtros_titulo{
+        font-size: 3rem;
+        font-family: "Bakbak One", sans-serif;
+    }
+
+    .offcanvas-header{
+        justify-content: space-around;  
+    }
+
+    .btn-close{
+    font-size: 15px;
+    margin: 0px;
+    }
+}
+
+.sidebar_filtros_cuerpo{
+    display: flex;
+    flex-direction: column;
+    font-size: 1.6rem;
+
+    .caja_lista_filtro{
+        padding: 0px 10px;
+    }
+
+    .clasificacion_filtro{
+        font-size: 2rem;
+        font-family: "Bakbak One", sans-serif;
+    }
+
+    .lista_filtros{
+        padding:0px;
+    }
+
+    .link_filtro{
+        
+        margin: 15px 0px;
+        list-style: none;
+        
+        a{
+            text-decoration: none;
+            color: black;
+            transition: color 0.2s ease-in;
+        }
+
+        a:hover{
+            color: red;
+        }
+    }
+}
+
+.seccion_filtros2{
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/*
+==========================================
+== Diseño de las cajas de los productos ==
+==========================================
+*/
+
+.producto{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* justify-content: center; */
+    align-items: center;
+    /*text-align: center;*/ /* Se le puede colocar solo a la clase caja_texto_producto */
+    background-color: white;
+    border-radius: 10px; /* Se le puede colocar al hoover */
+    border: 1.5px solid #013565;
+    padding: 15px;
+    /* padding: 10px; */ 
+    /* gap: 15px; */
+    width: 55%;
+    height: 70vw;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+    /* Imagen del producto */
+    .imagen_producto{
+        width: 75%;
+        /* width: 70% */
+    }
+
+    /* Nombre del producto y precio */
+    .caja_texto_producto{
+        display: flex;
+        flex-direction: column;
+        font-size: 1.2rem;
+        font-weight: bold;
+        font-family: "Inter", sans-serif;
+        text-align: center;
+        width: 100%;
+        gap: 5px;
+    }
+
+    /* Botón añadir */
+    .boton_añadir{
+        font-size: 1.3rem;
+        font-weight: bold;
+        font-family: "Inter", sans-serif;
+        background-color: #C7FDDB;
+        border-radius: 10px;
+        border: 2px solid #24CC3D;
+        padding: 4px 8px;
+        transition: background-color 0.2s ease, border 0.2s ease;
+    }
+
+    .boton_añadir:hover{
+        color:rgb(255, 255, 255);
+        background-color: #24CC3D;
+        border: 2px solid #C7FDDB;
+    }
+}
+
+.producto:hover{
+    box-shadow: 0px 4px 7px gray;
+    transform: translateY(-5px);
+}
+
+/*
+===================================
+== Diseño de filtro para móviles ==
+===================================
+*/
+
+/* Texto del botón filtro */
+.texto_filtro{ 
+    font-family: "Inter", sans-serif;
+    margin: 0px;
+}
+
+/* Filtros de orden */
+.filtro_orden{
+    background-color: red;
+    border: none;
+    color: white;
+    font-weight: 500;
+    font-size: 1.4rem;
+    font-family: "Bakbak One", sans-serif;  
+    padding: 5px;
+    width: 185px;
+    transition: background-color 0.2s ease;
+    /* width: 200px; */
+
+    .opcion_orden{
+        border: none;
+        font-weight: 500;
+        font-size: 0.8em;
+        padding: 5px;
+    }
+}
+
+.filtro_orden:hover{
+    background-color: rgb(178, 27, 27); 
+}
+
+
+.linea_compras{
+    border: 1px solid #013565;
+    margin: 0px;
+}
+
+/* 
+=============================================================
+== Propiedades para ocultar diseños para pantallas grandes ==
+=============================================================
+*/
+
+/* Texto de cantidad de resultados */
+.resultados{
+    font-family: "Inter", sans-serif;
+    display: none;
+}
+
+/* Filtro para pantallas grandes */
+.filtros_2{
+    display: none;
+}
+
+/*
+=================================
+== Breakpoint pantallas >456px ==
+=================================
+*/
+
+/* @media (min-width: 480px) */
+@media (min-width:456px) {
+    
+    .caja_compras .caja_productos{
+        flex-direction: row;
+        justify-content: center;
+        align-items: none;
+        flex-wrap: wrap;
+        /* padding: 25px 10px;*/
+    }
+
+    /*Tamaño producto */
+    .producto{
+        width: 40%;
+        height: 65vw;
+        
+        /* Tamaño imagen */
+        .imagen_producto{
+            width: 95%;
+        }
+        
+        /* Tamaño nombre y precio */
+        .caja_texto_producto{
+            font-size: 1.3rem;
+            gap: 10px;
+        }
+
+        /* Tamaño texto botón */
+        .boton_añadir{
+            font-size: 1.4rem;
+        }
+    }
+    
+    /* Largo del filtro por orden */
+    .filtro_orden{
+        width: 200px;
+    }
+}
+
+/*
+=================================
+== Breakpoint pantallas >568px ==
+=================================
+*/
+@media(min-width:568px){
+
+    .producto{
+
+        /* Tamaño nombre y precio */
+        .caja_texto_producto{
+            font-size: 1.6rem;
+        }
+        
+        /* Tamaño texto botón */
+        .boton_añadir{
+            font-size: 1.7rem;
+        }
+    }
+}
+
+/*
+===============================
+= Breakpoint pantallas >768px =
+===============================
+*/
+
+@media (min-width:768px) {
+    
+    /* Tamaño producto */
+    .producto{
+        width: 30%;
+        height: 45vw;
+
+        /* Tamaño nombre y precio */
+        .caja_texto_producto{
+            font-size: 1.5rem;
+        }
+
+        /* Tamaño texto botón */
+        .boton_añadir{
+            font-size: 1.6rem;
+        }
+    }
+
+    .caja_icono_filtro{
+        font-size: 1.5rem;
+    }
+
+    .filtro_orden .opcion_orden{
+        font-size: 0.9em;
+    }
+}
+
+/*
+==================================
+== Breakpoint pantallas >1020px ==
+==================================
+*/
+
+@media (min-width:1020px) {
+    
+    /* Ajuste de distribución de elementos */
+    .seccion_intermedia{
+        display: flex;
+        flex-direction: row;
+    }
+
+    .caja_compras{
+        width: 75%;
+    }
+
+    /* Tamaño producto */
+    .producto{
+        height: 35vw;
+
+         /* Tamaño nombre y precio */
+        .caja_texto_producto{
+            font-size: 1.7rem;
+        }
+
+        /* Tamaño texto botón */
+        .boton_añadir{
+            font-size: 1.8rem;
+        }
+    }
+
+    /* Texto Resultados */
+    .resultados{
+        display: block; /* Para que se pueda ver */
+        font-size: 1.3rem;
+        margin: 0px;
+    }
+
+    /* El filtro para móviles se oculta */
+    .caja_icono_filtro{
+        display: none;
+    }
+
+    #sidebar_filtros{
+        display: none;
+    }
+
+    /* Propiedades para alinear las lineas divisorias */
+    .filtros_1{
+        margin-top: 10.5px;
+        margin-bottom: 5px;
+    }
+    
+    /* Filtro para pantallas >1020px */
+    .filtros_2{
+        display: flex;
+        flex-direction: column;
+        margin-right: 15px;
+        padding: 11.5px 10px;
+        width: 25%;
+        gap: 50px;
+    }
+
+    /* Distribución de los tipos de filtros */
+    .seccion_filtros1{
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+
+        /* Título de los tipos de filtros */
+        .titulo_seccion_filtros{
+            font-size: 2.5rem;
+            font-weight: 500;
+            font-family: "Bakbak One", sans-serif;
+            margin: 0px;
+        }
+
+        .lista_filtros{
+            display: flex;
+            flex-direction: column;
+            gap:15px;
+            padding:0px;
+        }
+
+        .link_filtro{
+            font-size: 1.8rem;
+            list-style: none;
+            
+            a{
+                text-decoration: none;
+                color: black;
+                transition: color 0.2s ease-in;
+            }
+
+            a:hover{
+                color: red;
+            }
+        }
+
+        /* Texto de las checkbox */
+        .checkbox{
+            font-size: 1.8rem;
+            font-family: "Inter", sans-serif;
+        }
+    }
+}
+
+/*
+=============================================
+== Filtros funcionales (agregado)          ==
+=============================================
+*/
+
+/* Categoría seleccionada (escritorio y móvil) */
+.link_filtro a.activo{
+    color: red;
+    font-weight: bold;
+}
+
+/* Casillas de precio: se pueden marcar haciendo clic en el texto */
+.checkbox input,
+.checkbox label{
+    cursor: pointer;
+}
+
+/* Mensaje cuando no hay productos con los filtros elegidos */
+.sin_resultados{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    padding: 40px 10px;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: 1.6rem;
+
+    p{
+        margin: 0px;
+    }
+}
+
+.boton_limpiar{
+    font-size: 1.5rem;
+    font-weight: bold;
+    font-family: "Inter", sans-serif;
+    background-color: #C7FDDB;
+    border-radius: 10px;
+    border: 2px solid #24CC3D;
+    padding: 4px 12px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border 0.2s ease;
+}
+
+.boton_limpiar:hover{
+    background-color: #24CC3D;
+    border: 2px solid #C7FDDB;
+    color: white;
+}
